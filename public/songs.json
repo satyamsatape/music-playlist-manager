@@ -1,0 +1,114 @@
+[
+  {
+    "id": "song-01",
+    "title": "Neon Horizon",
+    "artist": "The Midnight Echo",
+    "genre": "Synthwave",
+    "duration": 234
+  },
+  {
+    "id": "song-02",
+    "title": "Velvet Rain",
+    "artist": "Clara Vance",
+    "genre": "Lo-Fi",
+    "duration": 188
+  },
+  {
+    "id": "song-03",
+    "title": "Electric Pines",
+    "artist": "Paper Satellites",
+    "genre": "Indie Rock",
+    "duration": 247
+  },
+  {
+    "id": "song-04",
+    "title": "Subway Solitude",
+    "artist": "Miles & The Quartet",
+    "genre": "Jazz",
+    "duration": 312
+  },
+  {
+    "id": "song-05",
+    "title": "Glass Skyline",
+    "artist": "Kairo",
+    "genre": "Electronic",
+    "duration": 215
+  },
+  {
+    "id": "song-06",
+    "title": "Golden Hour Drive",
+    "artist": "Sora & June",
+    "genre": "Pop",
+    "duration": 196
+  },
+  {
+    "id": "song-07",
+    "title": "Cassette Memories",
+    "artist": "Lowtide Collective",
+    "genre": "Lo-Fi",
+    "duration": 164
+  },
+  {
+    "id": "song-08",
+    "title": "Starlight Overdrive",
+    "artist": "Arcade Runner",
+    "genre": "Synthwave",
+    "duration": 268
+  },
+  {
+    "id": "song-09",
+    "title": "Coastal Static",
+    "artist": "Harbor Ghosts",
+    "genre": "Indie Rock",
+    "duration": 223
+  },
+  {
+    "id": "song-10",
+    "title": "Blue Note Cafe",
+    "artist": "Elena Brooks Trio",
+    "genre": "Jazz",
+    "duration": 289
+  },
+  {
+    "id": "song-11",
+    "title": "Pulse Circuit",
+    "artist": "Vexel",
+    "genre": "Electronic",
+    "duration": 241
+  },
+  {
+    "id": "song-12",
+    "title": "Mirrorball Fever",
+    "artist": "Nova Sterling",
+    "genre": "Pop",
+    "duration": 204
+  },
+  {
+    "id": "song-13",
+    "title": "Midnight Tea",
+    "artist": "Nori Beats",
+    "genre": "Lo-Fi",
+    "duration": 152
+  },
+  {
+    "id": "song-14",
+    "title": "Chrome Boulevard",
+    "artist": "The Midnight Echo",
+    "genre": "Synthwave",
+    "duration": 255
+  },
+  {
+    "id": "song-15",
+    "title": "Paper Lanterns",
+    "artist": "Paper Satellites",
+    "genre": "Indie Rock",
+    "duration": 231
+  },
+  {
+    "id": "song-16",
+    "title": "Gravity Shift",
+    "artist": "Kairo",
+    "genre": "Electronic",
+    "duration": 276
+  }
+]
